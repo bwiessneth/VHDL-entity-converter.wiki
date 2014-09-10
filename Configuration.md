@@ -130,7 +130,7 @@ This will create a text file with the latex code. You may specify a directory wh
 
 ## Data fields
 
-AVENTR can generate a table for your VHDL entity with the following data fields:
+VEC can generate a table for your VHDL entity with the following data fields:
 
 | Name        | Type      | Direction | Polarity | Description | Blank1 | Blank2 |
 |-------------|-----------|-----------|----------|-------------|--------|--------|
@@ -148,7 +148,7 @@ The order of the columns can not be changed, however you may select which column
 
 ## Generic signals
 
-AVENTR can generate a additional table for generic signals used by your entity with the following data fields:
+VEC can generate a additional table for generic signals used by your entity with the following data fields:
 
 | Name        | Type | Default value |
 |-------------|------|---------------|
