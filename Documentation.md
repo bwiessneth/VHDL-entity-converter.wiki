@@ -2,8 +2,8 @@
 ## Build VEC
 You can build VEC from the latest source files with the provided Makefile.
 
-    wget $repo
-    cd $dir
+    git clone https://github.com/bwiessneth/VHDL-entity-converter.git
+    cd VHDL-entity-converter
     make
 
 ## Configuration
